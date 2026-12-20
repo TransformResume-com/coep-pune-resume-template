@@ -1,2 +1,26 @@
-# coep-pune-resume-template
-An A4 resume for COEP Pune students and graduates applying for campus placements and internships.
+# COEP Pune Resume Template
+
+[Use this template on Transform Resume](https://www.transformresume.com/templates/coep-pune-resume-template?ref=github)
+
+![COEP Pune Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28f1b-f4a9-7556-ba72-f7f353b2076d/1797711006478.webp)
+
+[Download the sample PDF](coep-pune-resume-template.pdf)
+
+## About this template
+
+An A4 resume for COEP Pune students and graduates applying for campus placements and internships. It has a header with a logo, an education and certificates table, and grey section bars for thesis, projects, skills, experience and activities. No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
+
+## What is Transform Resume
+
+A free resume builder with templates and an AI assistant.
+- Click any line on the page and type. The layout stays put.
+- Your PDF looks exactly like the page you see.
+- Chat with the AI to change your resume for you.
+- Set colors, fonts and spacing until it looks like you.
+- Free to start, no card required.
+
+## How to make a resume with this template
+
+1. Open [Transform Resume](https://www.transformresume.com/?ref=github).
+2. Pick COEP Pune Resume Template in the template gallery.
+3. Add your own details in the editor. Export the PDF.
